@@ -42,7 +42,7 @@ Chrome でしか動作しません。（？）
 [ニコニコ動画](http://www.nicovideo.jp)
 
 画像リンク  
-![http://nl.simg.jp/img/a321/960064.c07541.jpg](http://nl.simg.jp/img/a321/960064.c07541.jpg)
+![折原ダビデ竜_thumb](http://nl.simg.jp/img/a321/960064.c07541.jpg)
 
 ![折原ダビデ竜_thumb]
-[折原ダビデ竜_thumb]: http://nl.simg.jp/img/a321/960064.c07541.jpg  "折原ダビデ竜_3"
+[折原ダビデ竜_thumb]: http://nl.simg.jp/img/a321/960064.c07541.jpg  "折原ダビデ竜"
