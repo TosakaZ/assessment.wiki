@@ -43,3 +43,6 @@ Chrome でしか動作しません。（？）
 
 画像リンク  
 ![http://nl.simg.jp/img/a321/960064.c07541.jpg](http://nl.simg.jp/img/a321/960064.c07541.jpg)
+
+![Firefox]
+[Firefox]: http://nl.simg.jp/img/a321/960064.c07541.jpg  "折原ダビデ竜"
