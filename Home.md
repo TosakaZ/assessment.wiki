@@ -29,5 +29,5 @@ Chrome でしか動作しません。（？）
 2. ２番
 3. ３番
 
-リンク
-[ニコニコ動画](www.nicovideo.jp)
+リンク  
+[ニコニコ動画](http://www.nicovideo.jp)
