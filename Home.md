@@ -45,4 +45,4 @@ Chrome でしか動作しません。（？）
 ![http://nl.simg.jp/img/a321/960064.c07541.jpg](http://nl.simg.jp/img/a321/960064.c07541.jpg)
 
 ![折原ダビデ竜_0]
-[折原ダビデ竜_1]: http://nl.simg.jp/img/a321/960064.c07541.jpg  "折原ダビデ竜_3"
+[折原ダビデ竜_0]: http://nl.simg.jp/img/a321/960064.c07541.jpg  "折原ダビデ竜_3"
